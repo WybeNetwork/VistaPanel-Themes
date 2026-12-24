@@ -10,18 +10,10 @@ Add this to your header advertising area:
 ```
 You may elect to replace our link with [your own kit's](https://fontawesome.com/kits), provided you use FontAwesome 5.x.
 
-## Why are there two icon_spritemap files, if icons are disabled? How can I add icons, and which one should I use?
-Icon stylesheets were kept for those that may want to use the Glass theme with icons. ``icon_spritemap.css`` contains the Jupiter icons, and ``icon_spritemap_paperlantern.css`` the default Paper Lantern ones.
+## Why are there two icon_spritemap files, and what do they do?
+``icon_spritemap.css`` is the default stylesheet for Glass and imports [jupiter-icons](../jupiter-icons).
 
-To use them, aside from linking to the icon stylesheet, you need to add this part to your footer advertising area:  
-```html
-<style type="text/css">
-.spriteicon_img {
-    display:inherit !important;
-}
-</style>
-```
-It may not look as great, but you can always customize it further.
+``icon_spritemap_paperlantern.css`` is kept as an optional alternative if you want the local Paper Lantern icon sprites instead.
 
 Basic icon positioning is provided in the CSS files.
 
