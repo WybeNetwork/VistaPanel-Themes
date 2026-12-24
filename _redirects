@@ -29,7 +29,7 @@
 /lightspace-green/* /lightspace/lightspace-green/:splat 301
 /lightspace-purple/* /lightspace/lightspace-purple/:splat 301
 /lightspace-red/* /lightspace/lightspace-red/:splat 301
-/vistainvented/* /lightspace/vistainvented/:splat 301
+/vistainvented/* /custom/vistainvented/:splat 301
 
 /lightspace/:theme/panel.css /lightspace/:theme/styles.css 301
 
