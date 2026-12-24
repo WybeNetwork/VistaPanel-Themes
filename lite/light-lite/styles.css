@@ -1,4 +1,5 @@
 @charset "utf-8";
+@import url('../../default/paper-lantern/styles.css');
 /* CSS Document */
 body,
 #cpanel_body {
@@ -1020,3 +1021,213 @@ input:focus#txtQuickFind {
 .icon-webalizer { background-size: 4709px 48px; background-position: -4555px 0; width: 48px; height: 48px; }
 .icon-webalizer_ftp { background-size: 4709px 48px; background-position: -4608px 0; width: 48px; height: 48px; }
 .icon-zone_editor { background-size: 4709px 48px; background-position: -4661px 0; width: 48px; height: 48px;}
+
+/* === Jupiter theme options and extras === */
+:root, :root[data-theme="light"], :root[data-theme="dark"], html[data-theme] {
+  --vpt-topbar-h: 50px;
+  --vpt-brand-w: 210px;
+  --vpt-brand-justify: flex-start;
+  --vpt-brand-logo-h: 32px;
+  --vpt-brand-bg: #4f5860;
+  --vpt-brand-text: #ffffff;
+  --vpt-brand-mobile-bg: #4f5860;
+  --vpt-body-bg: #f0f1f6;
+  --vpt-body-font: "Open Sans", sans-serif;
+  --vpt-heading-font: "Open Sans", sans-serif;
+  --vpt-body-font-size: 14px;
+  --vpt-body-weight: 400;
+  --vpt-body-text: #222222;
+  --vpt-heading: #222222;
+  --vpt-muted: #7b858c;
+  --vpt-subtle: #999999;
+  --vpt-link: #f85a16;
+  --vpt-link-hover: #4f5860;
+  --vpt-link-hover-decoration: none;
+  --vpt-accent: #f85a16;
+  --vpt-primary: #f85a16;
+  --vpt-primary-hover: #dd370a;
+  --vpt-primary-soft: #fff0e8;
+  --vpt-on-primary: #ffffff;
+  --vpt-surface: #ffffff;
+  --vpt-surface2: #f9f9f9;
+  --vpt-surface3: #f0f1f6;
+  --vpt-border: #d9e0e2;
+  --vpt-card-border: #d9e0e2;
+  --vpt-card-border-decl: 1px solid #d9e0e2;
+  --vpt-card-border-color: #d9e0e2;
+  --vpt-border-strong: #d9e0e2;
+  --vpt-control-border: #d9e0e2;
+  --vpt-selection-bg: #cce2ff;
+  --vpt-selection-text: rgba(0,0,0,.87);
+  --vpt-side-bg: #ffffff;
+  --vpt-side-border: #d9e0e2;
+  --vpt-side-text: #777777;
+  --vpt-side-hover-text: #f85a16;
+  --vpt-side-hover-bg: #f9f9f9;
+  --vpt-side-active-text: #293a4a;
+  --vpt-side-active-bg: #f0f1f6;
+  --vpt-side-active-border-left: 4px solid #f85a16;
+  --vpt-side-shadow: none;
+  --vpt-side-text-strong: #293a4a;
+  --vpt-topbar-bg: #ffffff;
+  --vpt-topbar-text: #4f5860;
+  --vpt-topbar-border: 1px solid #d9e0e2;
+  --vpt-topbar-shadow: none;
+  --vpt-topbar-divider: #d9e0e2;
+  --vpt-topbar-hover-bg: transparent;
+  --vpt-topbar-placeholder: #8f9bb3;
+  --vpt-topbar-search-focus-bg: rgba(0,0,0,.03);
+  --vpt-menu-bg: #ffffff;
+  --vpt-menu-hover-bg: #f85a16;
+  --vpt-menu-hover-text: #f0f1f6;
+  --vpt-card-bg: #ffffff;
+  --vpt-card-radius: 3px;
+  --vpt-card-shadow: none;
+  --vpt-card-hover-bg: #ffffff;
+  --vpt-card-hover-border: rgba(0,0,0,.125);
+  --vpt-card-hover-shadow: 0 0 10px 0 rgba(0,0,0,.125);
+  --vpt-card-header-bg: #ffffff;
+  --vpt-card-header-text: #f85a16;
+  --vpt-card-header-border: 1px solid #d9e0e2;
+  --vpt-card-header-padding: 20px 25px;
+  --vpt-card-title-size: 22px;
+  --vpt-card-title-weight: 400;
+  --vpt-card-title-transform: capitalize;
+  --vpt-card-toggle-color: #d9e0e2;
+  --vpt-card-body-padding: 15px 25px;
+  --vpt-info-title-bg: #ffffff;
+  --vpt-info-title-color: #f85a16;
+  --vpt-tile-bg: #f9f9f9;
+  --vpt-tile-border: 1px solid #e5e5e5;
+  --vpt-tile-radius: 2px;
+  --vpt-tile-text: #222222;
+  --vpt-tile-icon: #222222;
+  --vpt-tile-hover-bg: #f9f9f9;
+  --vpt-tile-hover-border: #cecece;
+  --vpt-tile-hover-text: #f85a16;
+  --vpt-tile-hover-icon: #f85a16;
+  --vpt-tile-gap: 12px;
+  --vpt-tile-min-h: 68px;
+  --vpt-tile-padding: 10px 12px;
+  --vpt-tile-font-size: 14px;
+  --vpt-tile-direction: row;
+  --vpt-tile-align: center;
+  --vpt-tile-justify: flex-start;
+  --vpt-tile-text-align: left;
+  --vpt-tile-icon-w: 42px;
+  --vpt-tile-icon-h: 42px;
+  --vpt-tile-icon-size: 32px;
+  --vpt-tile-inner-gap: 10px;
+  --vpt-tool-icon-display: inline-flex;
+  --vpt-tool-grid-cols: repeat(auto-fill, minmax(210px, 1fr));
+  --vpt-input-bg: #ffffff;
+  --vpt-input-border: #d9e0e2;
+  --vpt-input-text: #222222;
+  --vpt-input-radius: 4px;
+  --vpt-input-height: 38px;
+  --vpt-input-placeholder: #8f9bb3;
+  --vpt-btn-radius: 4px;
+  --vpt-btn-weight: 400;
+  --vpt-btn-border-width: 1px;
+  --vpt-btn-shadow: none;
+  --vpt-btn-transform: none;
+  --vpt-btn-height: 38px;
+  --vpt-btn-font-size: 14px;
+  --vpt-btn-default-bg: var(--vpt-surface);
+  --vpt-btn-default-border: var(--vpt-border-strong);
+  --vpt-btn-default-text: var(--vpt-body-text);
+  --vpt-btn-default-hover-bg: var(--vpt-surface2);
+  --vpt-footer-bg: transparent;
+  --vpt-footer-color: #222222;
+  --vpt-footer-border: 0 solid #d9e0e2;
+  --vpt-footer-padding: 14px 0 20px;
+  --vpt-footer-link: #222222;
+  --vpt-module-bg: #ffffff;
+  --vpt-module-border: 1px solid #d9e0e2;
+  --vpt-module-shadow: none;
+  --vpt-module-radius: 3px;
+  --vpt-module-padding: 18px 24px 24px;
+  --vpt-page-header-size: 30px;
+  --vpt-page-header-weight: 300;
+  --vpt-page-header-border-left: 4px solid #f85a16;
+  --vpt-page-header-border-bottom: 0;
+  --vpt-page-header-padding: 0 0 0 .6em;
+  --vpt-page-header-margin: 0 0 20px;
+  --vpt-table-head-bg: #ffffff;
+  --vpt-table-head-color: #222222;
+  --vpt-table-head-size: 14px;
+  --vpt-table-head-weight: 600;
+  --vpt-table-head-transform: none;
+  --vpt-table-cell-padding: 10px 12px;
+  --vpt-table-bg: #ffffff;
+  --vpt-h2-size: 24px;
+  --vpt-h2-weight: 300;
+  --vpt-h2-border: 1px solid #d9e0e2;
+  --vpt-h2-padding: .5em;
+  --vpt-progress-h: 6px;
+  --vpt-progress-radius: 6px;
+  --vpt-progress-bg: #f8f9fa;
+  --vpt-progress-bar: #f85a16;
+  --vpt-success: #3c763d;
+  --vpt-success-soft: #dff0d8;
+  --vpt-success-text: #3c763d;
+  --vpt-warning: #8a6d3b;
+  --vpt-warning-soft: #fcf8e3;
+  --vpt-warning-text: #8a6d3b;
+  --vpt-danger: #a94442;
+  --vpt-danger-soft: #f2dede;
+  --vpt-danger-text: #a94442;
+  --vpt-info: #31708f;
+  --vpt-info-soft: #d9edf7;
+  --vpt-info-text: #31708f;
+  --vpt-media-bg: transparent;
+  color-scheme: light;
+}
+
+/* === Jupiter icon integration === */
+html body.jp .jp-tool-link[href*="option=passwordchange"] .jp-tool-icon { background-image:url('img/icon_spritemap.svg') !important; background-repeat:no-repeat !important; background-size:4709px 48px !important; background-position:-1113px 0 !important; width:48px !important; height:48px !important; font-size:0 !important; line-height:0 !important; }
+html body.jp .jp-tool-link[href*="option=changelanguage"] .jp-tool-icon { background-image:url('img/icon_spritemap.svg') !important; background-repeat:no-repeat !important; background-size:4709px 48px !important; background-position:-1060px 0 !important; width:48px !important; height:48px !important; font-size:0 !important; line-height:0 !important; }
+html body.jp .jp-tool-link[href*="option=changeemail"] .jp-tool-icon { background-image:url('img/icon_spritemap.svg') !important; background-repeat:no-repeat !important; background-size:4709px 48px !important; background-position:-1272px 0 !important; width:48px !important; height:48px !important; font-size:0 !important; line-height:0 !important; }
+html body.jp .jp-tool-link[href*="option=gettingstarted"] .jp-tool-icon { background-image:url('img/icon_spritemap.svg') !important; background-repeat:no-repeat !important; background-size:4709px 48px !important; background-position:-848px 0 !important; width:48px !important; height:48px !important; font-size:0 !important; line-height:0 !important; }
+html body.jp .jp-tool-link[href*="option=upgrade&"] .jp-tool-icon { background-image:url('img/icon_spritemap.svg') !important; background-repeat:no-repeat !important; background-size:4709px 48px !important; background-position:-4237px 0 !important; width:48px !important; height:48px !important; font-size:0 !important; line-height:0 !important; }
+html body.jp .jp-tool-link[href*="option=accountsettings"] .jp-tool-icon { background-image:url('img/icon_spritemap.svg') !important; background-repeat:no-repeat !important; background-size:4709px 48px !important; background-position:-4290px 0 !important; width:48px !important; height:48px !important; font-size:0 !important; line-height:0 !important; }
+html body.jp .jp-tool-link[href*="filemanager.ai"] .jp-tool-icon { background-image:url('img/icon_spritemap.svg') !important; background-repeat:no-repeat !important; background-size:4709px 48px !important; background-position:-1960px 0 !important; width:48px !important; height:48px !important; font-size:0 !important; line-height:0 !important; }
+html body.jp .jp-tool-link[href*="option=protectedfolders"] .jp-tool-icon { background-image:url('img/icon_spritemap.svg') !important; background-repeat:no-repeat !important; background-size:4709px 48px !important; background-position:-1484px 0 !important; width:48px !important; height:48px !important; font-size:0 !important; line-height:0 !important; }
+html body.jp .jp-tool-link[href*="option=diskspace"] .jp-tool-icon { background-image:url('img/icon_spritemap.svg') !important; background-repeat:no-repeat !important; background-size:4709px 48px !important; background-position:-1537px 0 !important; width:48px !important; height:48px !important; font-size:0 !important; line-height:0 !important; }
+html body.jp .jp-tool-link[href*="option=ftpsettings"] .jp-tool-icon { background-image:url('img/icon_spritemap.svg') !important; background-repeat:no-repeat !important; background-size:4709px 48px !important; background-position:-2066px 0 !important; width:48px !important; height:48px !important; font-size:0 !important; line-height:0 !important; }
+html body.jp .jp-tool-link[href*="option=ftpclients"] .jp-tool-icon { background-image:url('img/icon_spritemap.svg') !important; background-repeat:no-repeat !important; background-size:4709px 48px !important; background-position:-2119px 0 !important; width:48px !important; height:48px !important; font-size:0 !important; line-height:0 !important; }
+html body.jp .jp-tool-link[href*="option=backup&"] .jp-tool-icon { background-image:url('img/icon_spritemap.svg') !important; background-repeat:no-repeat !important; background-size:4709px 48px !important; background-position:-742px 0 !important; width:48px !important; height:48px !important; font-size:0 !important; line-height:0 !important; }
+html body.jp .jp-tool-link[href*="option=pma&"] .jp-tool-icon { background-image:url('img/icon_spritemap.svg') !important; background-repeat:no-repeat !important; background-size:4709px 48px !important; background-position:-3124px 0 !important; width:48px !important; height:48px !important; font-size:0 !important; line-height:0 !important; }
+html body.jp .jp-tool-link[href*="option=mysql&"] .jp-tool-icon { background-image:url('img/icon_spritemap.svg') !important; background-repeat:no-repeat !important; background-size:4709px 48px !important; background-position:-2912px 0 !important; width:48px !important; height:48px !important; font-size:0 !important; line-height:0 !important; }
+html body.jp .jp-tool-link[href*="option=remotemysql&"] .jp-tool-icon { background-image:url('img/icon_spritemap.svg') !important; background-repeat:no-repeat !important; background-size:4709px 48px !important; background-position:-3495px 0 !important; width:48px !important; height:48px !important; font-size:0 !important; line-height:0 !important; }
+html body.jp .jp-tool-link[href*="option=psql&"] .jp-tool-icon { background-image:url('img/icon_spritemap.svg') !important; background-repeat:no-repeat !important; background-size:4709px 48px !important; background-position:-3336px 0 !important; width:48px !important; height:48px !important; font-size:0 !important; line-height:0 !important; }
+html body.jp .jp-tool-link[href*="option=domains&"] .jp-tool-icon { background-image:url('img/icon_spritemap.svg') !important; background-repeat:no-repeat !important; background-size:4709px 48px !important; background-position:-0px 0 !important; width:48px !important; height:48px !important; font-size:0 !important; line-height:0 !important; }
+html body.jp .jp-tool-link[href*="option=subdomains&"] .jp-tool-icon { background-image:url('img/icon_spritemap.svg') !important; background-repeat:no-repeat !important; background-size:4709px 48px !important; background-position:-3972px 0 !important; width:48px !important; height:48px !important; font-size:0 !important; line-height:0 !important; }
+html body.jp .jp-tool-link[href*="option=parked&"] .jp-tool-icon { background-image:url('img/icon_spritemap.svg') !important; background-repeat:no-repeat !important; background-size:4709px 48px !important; background-position:-159px 0 !important; width:48px !important; height:48px !important; font-size:0 !important; line-height:0 !important; }
+html body.jp .jp-tool-link[href*="option=redirect&"] .jp-tool-icon { background-image:url('img/icon_spritemap.svg') !important; background-repeat:no-repeat !important; background-size:4709px 48px !important; background-position:-3442px 0 !important; width:48px !important; height:48px !important; font-size:0 !important; line-height:0 !important; }
+html body.jp .jp-tool-link[href*="option=emailaccounts&"] .jp-tool-icon { background-image:url('img/icon_spritemap.svg') !important; background-repeat:no-repeat !important; background-size:4709px 48px !important; background-position:-1589px 0 !important; width:48px !important; height:48px !important; font-size:0 !important; line-height:0 !important; }
+html body.jp .jp-tool-link[href*="option=emailforwarder&"] .jp-tool-icon { background-image:url('img/icon_spritemap.svg') !important; background-repeat:no-repeat !important; background-size:4709px 48px !important; background-position:-2013px 0 !important; width:48px !important; height:48px !important; font-size:0 !important; line-height:0 !important; }
+html body.jp .jp-tool-link[href*="option=mxrecords&"] .jp-tool-icon { background-image:url('img/icon_spritemap.svg') !important; background-repeat:no-repeat !important; background-size:4709px 48px !important; background-position:-1748px 0 !important; width:48px !important; height:48px !important; font-size:0 !important; line-height:0 !important; }
+html body.jp .jp-tool-link[href*="option=spfrecords&"] .jp-tool-icon { background-image:url('img/icon_spritemap.svg') !important; background-repeat:no-repeat !important; background-size:4709px 48px !important; background-position:-106px 0 !important; width:48px !important; height:48px !important; font-size:0 !important; line-height:0 !important; }
+html body.jp .jp-tool-link[href$="option=emailaccounts"] .jp-tool-icon { background-image:url('img/icon_spritemap.svg') !important; background-repeat:no-repeat !important; background-size:4709px 48px !important; background-position:-1695px 0 !important; width:48px !important; height:48px !important; font-size:0 !important; line-height:0 !important; }
+html body.jp .jp-tool-link[href*="option=stats2&"] .jp-tool-icon { background-image:url('img/icon_spritemap.svg') !important; background-repeat:no-repeat !important; background-size:4709px 48px !important; background-position:-689px 0 !important; width:48px !important; height:48px !important; font-size:0 !important; line-height:0 !important; }
+html body.jp .jp-tool-link[href*="option=errorlogchoose&"] .jp-tool-icon { background-image:url('img/icon_spritemap.svg') !important; background-repeat:no-repeat !important; background-size:4709px 48px !important; background-position:-1907px 0 !important; width:48px !important; height:48px !important; font-size:0 !important; line-height:0 !important; }
+html body.jp .jp-tool-link[href*="option=phpconfig&"] .jp-tool-icon { background-image:url('img/icon_spritemap.svg') !important; background-repeat:no-repeat !important; background-size:4709px 48px !important; background-position:-3071px 0 !important; width:48px !important; height:48px !important; font-size:0 !important; line-height:0 !important; }
+html body.jp .jp-tool-link[href*="option=accesslogchoose&"] .jp-tool-icon { background-image:url('img/icon_spritemap.svg') !important; background-repeat:no-repeat !important; background-size:4709px 48px !important; background-position:-3389px 0 !important; width:48px !important; height:48px !important; font-size:0 !important; line-height:0 !important; }
+html body.jp .jp-tool-link[href*="option=deny_ip&"] .jp-tool-icon { background-image:url('img/icon_spritemap.svg') !important; background-repeat:no-repeat !important; background-size:4709px 48px !important; background-position:-2435px 0 !important; width:48px !important; height:48px !important; font-size:0 !important; line-height:0 !important; }
+html body.jp .jp-tool-link[href*="option=ssl&"] .jp-tool-icon { background-image:url('img/icon_spritemap.svg') !important; background-repeat:no-repeat !important; background-size:4709px 48px !important; background-position:-3919px 0 !important; width:48px !important; height:48px !important; font-size:0 !important; line-height:0 !important; }
+html body.jp .jp-tool-link[href*="option=sitebuilder&"] .jp-tool-icon { background-image:url('img/icon_spritemap.svg') !important; background-repeat:no-repeat !important; background-size:4709px 48px !important; background-position:-3760px 0 !important; width:48px !important; height:48px !important; font-size:0 !important; line-height:0 !important; }
+html body.jp .jp-tool-link[href*="option=installer&"] .jp-tool-icon { background-image:url('img/icon_spritemap.png') !important; background-repeat:no-repeat !important; background-position:-237px -5px !important; width:48px !important; height:48px !important; font-size:0 !important; line-height:0 !important; }
+html body.jp .jp-tool-link[href*="option=seotools&"] .jp-tool-icon { background-image:url('img/icon_spritemap.png') !important; background-repeat:no-repeat !important; background-position:-179px -5px !important; width:48px !important; height:48px !important; font-size:0 !important; line-height:0 !important; }
+html body.jp .jp-tool-link[href*="option=phpchangeconfig&"] .jp-tool-icon { background-image:url('img/icon_spritemap.svg') !important; background-repeat:no-repeat !important; background-size:4709px 48px !important; background-position:-2806px 0 !important; width:48px !important; height:48px !important; font-size:0 !important; line-height:0 !important; }
+html body.jp .jp-tool-link[href*="option=setphpversion&"] .jp-tool-icon { background-image:url('img/icon_spritemap.png') !important; background-repeat:no-repeat !important; background-position:-121px -179px !important; width:48px !important; height:48px !important; font-size:0 !important; line-height:0 !important; }
+html body.jp .jp-tool-link[href*="option=ecommerce&"] .jp-tool-icon { background-image:url('img/icon_spritemap.png') !important; background-repeat:no-repeat !important; background-position:-179px -179px !important; width:48px !important; height:48px !important; font-size:0 !important; line-height:0 !important; }
+html body.jp .jp-tool-link[href*="option=cron&"] .jp-tool-icon { background-image:url('img/icon_spritemap.svg') !important; background-repeat:no-repeat !important; background-size:4709px 48px !important; background-position:-1378px 0 !important; width:48px !important; height:48px !important; font-size:0 !important; line-height:0 !important; }
+html body.jp .jp-tool-link[href*="option=cnamerecords&"] .jp-tool-icon { background-image:url('img/icon_spritemap.svg') !important; background-repeat:no-repeat !important; background-size:4709px 48px !important; background-position:-3707px 0 !important; width:48px !important; height:48px !important; font-size:0 !important; line-height:0 !important; }
+html body.jp .jp-tool-link[href*="option=errorpages&"] .jp-tool-icon { background-image:url('img/icon_spritemap.svg') !important; background-repeat:no-repeat !important; background-size:4709px 48px !important; background-position:-1854px 0 !important; width:48px !important; height:48px !important; font-size:0 !important; line-height:0 !important; }
+html body.jp .jp-tool-link[href*="option=tutorialdomain&"] .jp-tool-icon { background-image:url('img/icon_spritemap.svg') !important; background-repeat:no-repeat !important; background-size:4709px 48px !important; background-position:-1219px 0 !important; width:48px !important; height:48px !important; font-size:0 !important; line-height:0 !important; }
+html body.jp .jp-tool-link[href*="tutorials.securesignup"] .jp-tool-icon { background-image:url('img/icon_spritemap.svg') !important; background-repeat:no-repeat !important; background-size:4709px 48px !important; background-position:-1219px 0 !important; width:48px !important; height:48px !important; font-size:0 !important; line-height:0 !important; }
+html body.jp .jp-tool-link[href*="byet.net"] .jp-tool-icon { background-image:url('img/icon_spritemap.png') !important; background-repeat:no-repeat !important; background-position:-179px -5px !important; width:48px !important; height:48px !important; font-size:0 !important; line-height:0 !important; }
+html body.jp .jp-tool-link[href*="option=supportnewticket"] .jp-tool-icon { background-image:url('img/icon_spritemap.svg') !important; background-repeat:no-repeat !important; background-size:4709px 48px !important; background-position:-1272px 0 !important; width:48px !important; height:48px !important; font-size:0 !important; line-height:0 !important; }
+html body.jp .jp-tool-link[href*="option=supportopentickets"] .jp-tool-icon { background-image:url('img/icon_spritemap.svg') !important; background-repeat:no-repeat !important; background-size:4709px 48px !important; background-position:-1695px 0 !important; width:48px !important; height:48px !important; font-size:0 !important; line-height:0 !important; }
+html body.jp .jp-tool-link[href*="option=supportclosedtickets"] .jp-tool-icon { background-image:url('img/icon_spritemap.svg') !important; background-repeat:no-repeat !important; background-size:4709px 48px !important; background-position:-424px 0 !important; width:48px !important; height:48px !important; font-size:0 !important; line-height:0 !important; }
