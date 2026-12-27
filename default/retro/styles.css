@@ -797,7 +797,7 @@ label {
   --vpt-tile-icon-size: 30px;
   --vpt-tile-inner-gap: 4px;
   --vpt-tool-icon-display: inline-flex;
-  --vpt-tool-grid-cols: repeat(auto-fill, minmax(110px, 1fr));
+  --vpt-tool-grid-cols: repeat(auto-fill, minmax(72px, 1fr));
   --vpt-input-bg: #ffffff;
   --vpt-input-border: #aaaaaa;
   --vpt-input-text: #333333;
@@ -888,4 +888,336 @@ html body.jp .btn-primary:hover, html body.jp .btn-primary:focus {
 
 html body.jp#cpanel_body {
   background-image:url("img/ui_sprites_bg_snap_to_smallest_width.png") !important; background-repeat:repeat-x !important; background-position:0 -1609px !important;
+}
+
+/* === Retro X3 layout === */
+html {
+  background-color: #e6e6e6 !important;
+  background-image: url("img/ui_sprites_bg_snap_to_smallest_width.png") !important;
+  background-repeat: repeat-x !important;
+  background-position: 0 -1609px !important;
+}
+html body.jp#cpanel_body {
+  position: relative !important;
+  box-sizing: border-box !important;
+  width: 750px !important;
+  max-width: calc(100vw - 16px) !important;
+  min-height: calc(100vh - 10px) !important;
+  margin: 10px auto 0 auto !important;
+  padding: 0 15px 60px 15px !important;
+  background: #ffffff url("img/heading_sprites_compleximg.png") top left / auto 145px repeat-x !important;
+  border: 3px ridge #cccccc !important;
+  color: #333333 !important;
+}
+html body.jp header.jp-topbar,
+html body.jp.jp-collapsed header.jp-topbar {
+  position: relative !important;
+  top: auto !important;
+  right: auto !important;
+  bottom: auto !important;
+  left: auto !important;
+  width: auto !important;
+  height: 145px !important;
+  min-height: 145px !important;
+  margin: 0 -15px !important;
+  padding: 0 0 0 10px !important;
+  display: flex !important;
+  align-items: flex-start !important;
+  gap: 6px !important;
+  background: transparent !important;
+  border: 0 !important;
+  box-shadow: none !important;
+  z-index: 2 !important;
+  box-sizing: border-box !important;
+}
+html body.jp header.jp-topbar .jp-topbar-actions {
+  height: 39px !important;
+  margin-left: auto !important;
+  gap: 0 !important;
+  display: flex !important;
+  align-items: center !important;
+}
+html body.jp header.jp-topbar .jp-round-btn {
+  width: 30px !important;
+  height: 30px !important;
+  min-width: 30px !important;
+  margin: 0 !important;
+  border: 0 !important;
+  border-left: 1px solid #999999 !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  color: #333333 !important;
+  font-size: 14px !important;
+}
+html body.jp header.jp-topbar .jp-round-btn:hover,
+html body.jp header.jp-topbar .jp-round-btn:focus {
+  background: transparent !important;
+  color: #000000 !important;
+}
+html body.jp header.jp-topbar .jp-nav-toggle {
+  display: none !important;
+}
+html body.jp header.jp-topbar .jp-search,
+html body.jp header.jp-topbar .jp-search:hover,
+html body.jp header.jp-topbar .jp-search:focus-within {
+  width: 170px !important;
+  max-width: 170px !important;
+  height: 39px !important;
+  margin: 0 4px 0 0 !important;
+  display: flex !important;
+  align-items: center !important;
+  transition: none !important;
+}
+html body.jp header.jp-topbar .jp-search-input,
+html body.jp header.jp-topbar .jp-search:hover .jp-search-input,
+html body.jp header.jp-topbar .jp-search:focus-within .jp-search-input {
+  width: 100% !important;
+  height: 24px !important;
+  padding: 0 26px 0 6px !important;
+  border: 1px solid #999999 !important;
+  border-left: 1px solid #999999 !important;
+  border-radius: 0 !important;
+  background: #ffffff !important;
+  color: #333333 !important;
+  font-family: Verdana, Arial, Helvetica, sans-serif !important;
+  font-size: 11px !important;
+  box-shadow: none !important;
+  box-sizing: border-box !important;
+}
+html body.jp header.jp-topbar .jp-search-input:not(:focus)::placeholder {
+  color: #666666 !important;
+}
+html body.jp header.jp-topbar .jp-search-icon {
+  right: 8px !important;
+  color: #333333 !important;
+  font-size: 12px !important;
+}
+/* The Jupiter sidebar rail is replaced by the X3 masthead */
+html body.jp aside#jpSidebar.jp-sidebar,
+html body.jp.jp-collapsed aside#jpSidebar.jp-sidebar {
+  position: absolute !important;
+  top: 0 !important;
+  left: 0 !important;
+  right: auto !important;
+  bottom: auto !important;
+  width: 0 !important;
+  height: 0 !important;
+  min-height: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  display: block !important;
+  overflow: visible !important;
+  background: transparent !important;
+  border: 0 !important;
+  box-shadow: none !important;
+  transform: none !important;
+  visibility: visible !important;
+  z-index: 3 !important;
+}
+html body.jp aside#jpSidebar.jp-sidebar > .jp-nav,
+html body.jp aside#jpSidebar.jp-sidebar .jp-collapse-btn,
+html body.jp aside#jpSidebar.jp-sidebar .jp-sidebar-ad {
+  display: none !important;
+}
+html body.jp aside#jpSidebar.jp-sidebar > a.jp-brand,
+html body.jp.jp-collapsed aside#jpSidebar.jp-sidebar > a.jp-brand {
+  position: absolute !important;
+  top: 49px !important;
+  left: 32px !important;
+  width: 260px !important;
+  height: 50px !important;
+  min-height: 50px !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: flex-start !important;
+  background: transparent !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  text-decoration: none !important;
+  transform: none !important;
+  z-index: 4 !important;
+}
+html body.jp aside#jpSidebar.jp-sidebar > a.jp-brand .jp-brand-logo {
+  display: block !important;
+  width: auto !important;
+  height: 50px !important;
+  max-width: 240px !important;
+  max-height: 50px !important;
+  object-fit: contain !important;
+}
+html body.jp aside#jpSidebar.jp-sidebar > a.jp-brand .jp-brand-name {
+  display: none !important;
+}
+html body.jp main#jp-page.jp-page,
+html body.jp.jp-collapsed main#jp-page.jp-page {
+  width: auto !important;
+  max-width: none !important;
+  min-height: 0 !important;
+  margin: 0 !important;
+  padding: 6px 0 0 0 !important;
+  background: transparent !important;
+}
+html body.jp.jp-home main#jp-page.jp-page {
+  padding-top: 6px !important;
+}
+html body.jp-module main#jp-page.jp-page .jp-page-inner {
+  overflow-x: hidden !important;
+}
+html body.jp-module main#jp-page.jp-page .jp-page-inner .jp-table-scroll {
+  overflow-x: hidden !important;
+  max-width: 100% !important;
+}
+html body.jp-module main#jp-page.jp-page .jp-page-inner table {
+  max-width: 100% !important;
+}
+html body.jp-module main#jp-page.jp-page .jp-page-inner table.table,
+html body.jp-module main#jp-page.jp-page .jp-page-inner table.sortable,
+html body.jp-module main#jp-page.jp-page .jp-page-inner table[id$="tbl"],
+html body.jp-module main#jp-page.jp-page .jp-page-inner table.jp-data {
+  width: 100% !important;
+  table-layout: auto !important;
+}
+html body.jp-module main#jp-page.jp-page .jp-page-inner table.table > thead > tr > th,
+html body.jp-module main#jp-page.jp-page .jp-page-inner table.table > tbody > tr > th,
+html body.jp-module main#jp-page.jp-page .jp-page-inner table.sortable th,
+html body.jp-module main#jp-page.jp-page .jp-page-inner table[id$="tbl"] th,
+html body.jp-module main#jp-page.jp-page .jp-page-inner table.jp-data th,
+html body.jp-module main#jp-page.jp-page .jp-page-inner .table > tbody > tr > td,
+html body.jp-module main#jp-page.jp-page .jp-page-inner table.sortable td,
+html body.jp-module main#jp-page.jp-page .jp-page-inner table[id$="tbl"] td,
+html body.jp-module main#jp-page.jp-page .jp-page-inner table.jp-data td {
+  white-space: normal !important;
+  word-break: break-word !important;
+  overflow-wrap: anywhere !important;
+}
+html body.jp-module main#jp-page.jp-page .jp-page-inner table.table > thead > tr > th,
+html body.jp-module main#jp-page.jp-page .jp-page-inner table.table > tbody > tr > th,
+html body.jp-module main#jp-page.jp-page .jp-page-inner table.sortable th,
+html body.jp-module main#jp-page.jp-page .jp-page-inner table[id$="tbl"] th,
+html body.jp-module main#jp-page.jp-page .jp-page-inner table.jp-data th {
+  white-space: nowrap !important;
+  word-break: normal !important;
+  overflow-wrap: normal !important;
+  padding: 8px 4px !important;
+  font-size: 11px !important;
+}
+html body.jp .jp-home-grid {
+  grid-template-columns: 250px minmax(0, 1fr) !important;
+  gap: 10px !important;
+}
+html body.jp .jp-domain-form {
+  flex-wrap: nowrap !important;
+  align-items: center !important;
+  gap: 6px !important;
+}
+html body.jp .jp-domain-form input.form-control {
+  flex: 1 1 0 !important;
+  width: auto !important;
+  min-width: 0 !important;
+}
+html body.jp .jp-domain-form select.form-control {
+  flex: 0 0 100px !important;
+  width: 100px !important;
+  min-width: 100px !important;
+  padding-right: 26px !important;
+}
+html body.jp .jp-domain-form .btn,
+html body.jp .jp-domain-form input[type="submit"],
+html body.jp .jp-domain-form button {
+  flex: 0 0 auto !important;
+  align-self: center !important;
+  margin: 0 !important;
+  white-space: nowrap !important;
+}
+html body.jp .jp-home-side {
+  grid-column: 1 !important;
+  grid-row: 1 !important;
+}
+html body.jp .jp-home-main {
+  grid-column: 2 !important;
+  grid-row: 1 !important;
+}
+@media (max-width: 599px) {
+  html body.jp .jp-home-grid {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+  html body.jp .jp-home-side {
+    grid-column: 1 !important;
+    grid-row: 1 !important;
+  }
+  html body.jp .jp-home-main {
+    grid-column: 1 !important;
+    grid-row: 2 !important;
+  }
+  html body.jp-module main#jp-page.jp-page .jp-page-inner {
+    padding: 8px 10px 14px !important;
+  }
+  html body.jp-module main#jp-page.jp-page .jp-page-inner .row {
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+  }
+  html body.jp-module main#jp-page.jp-page .jp-page-inner table.table > thead > tr > th,
+  html body.jp-module main#jp-page.jp-page .jp-page-inner table.table > tbody > tr > th,
+  html body.jp-module main#jp-page.jp-page .jp-page-inner table.sortable th,
+  html body.jp-module main#jp-page.jp-page .jp-page-inner table[id$="tbl"] th,
+  html body.jp-module main#jp-page.jp-page .jp-page-inner table.jp-data th,
+  html body.jp-module main#jp-page.jp-page .jp-page-inner .table > tbody > tr > td,
+  html body.jp-module main#jp-page.jp-page .jp-page-inner table.sortable td,
+  html body.jp-module main#jp-page.jp-page .jp-page-inner table[id$="tbl"] td,
+  html body.jp-module main#jp-page.jp-page .jp-page-inner table.jp-data td {
+    padding: 5px 4px !important;
+    font-size: 10px !important;
+    white-space: normal !important;
+    word-break: break-word !important;
+    overflow-wrap: anywhere !important;
+  }
+  html body.jp-module main#jp-page.jp-page .jp-page-inner table.table > thead > tr > th,
+  html body.jp-module main#jp-page.jp-page .jp-page-inner table.table > tbody > tr > th,
+  html body.jp-module main#jp-page.jp-page .jp-page-inner table.sortable th,
+  html body.jp-module main#jp-page.jp-page .jp-page-inner table[id$="tbl"] th,
+  html body.jp-module main#jp-page.jp-page .jp-page-inner table.jp-data th {
+    padding: 5px 3px !important;
+    font-size: 9px !important;
+  }
+  html body.jp-module main#jp-page.jp-page .jp-page-inner table.table > thead > tr > th:last-child,
+  html body.jp-module main#jp-page.jp-page .jp-page-inner table.table > tbody > tr > th:last-child,
+  html body.jp-module main#jp-page.jp-page .jp-page-inner table.sortable th:last-child,
+  html body.jp-module main#jp-page.jp-page .jp-page-inner table[id$="tbl"] th:last-child,
+  html body.jp-module main#jp-page.jp-page .jp-page-inner table.jp-data th:last-child {
+    white-space: nowrap !important;
+    word-break: normal !important;
+    overflow-wrap: normal !important;
+  }
+}
+@media (min-width: 600px) {
+  html body.jp-module main#jp-page.jp-page .jp-page-inner form[name="domain"] > table[role="presentation"] {
+    width: 100% !important;
+  }
+  html body.jp-module main#jp-page.jp-page .jp-page-inner form[name="domain"] label[for="domain"] {
+    display: block !important;
+  }
+  html body.jp-module main#jp-page.jp-page .jp-page-inner form[name="domain"] #domain {
+    width: calc(100% - 300px) !important;
+    max-width: 320px !important;
+  }
+  html body.jp-module main#jp-page.jp-page .jp-page-inner form[name="domain"] select[name="domain_selector"] {
+    width: 260px !important;
+    max-width: 260px !important;
+  }
+  html body.jp-module main#jp-page.jp-page .jp-page-inner form[name="domain"] .jp-sep {
+    padding: 0 6px !important;
+  }
+}
+html body.jp footer.jp-footer {
+  margin: 15px 0 0 0 !important;
+  padding: 0 !important;
+  background: transparent !important;
+  border: 0 !important;
+  height: auto !important;
+  min-height: 0 !important;
+  font-size: 10px !important;
+  text-align: center !important;
 }
