@@ -1,0 +1,371 @@
+.icon-account_preferences,
+.icon-address_importer,
+.icon-analog_stats,
+.icon-anonymous_ftp,
+.icon-apache_handlers,
+.icon-apache_spam_assassin,
+.icon-api_shell,
+.icon-api_tokens,
+.icon-application_manager,
+.icon-archive,
+.icon-autoresponders,
+.icon-awstats,
+.icon-backup,
+.icon-backup_wizard,
+.icon-bandwidth,
+.icon-boxtrapper,
+.icon-calendar_and_contacts,
+.icon-calendar_contact_management,
+.icon-canary,
+.icon-change_language,
+.icon-change_password,
+.icon-change_style,
+.icon-clam_av,
+.icon-contact_information,
+.icon-cpanel-koality-plugin,
+.icon-cpanel-sitejet-plugin,
+.icon-cpanel-socialbee-plugin,
+.icon-cron_jobs,
+.icon-default_address,
+.icon-directory_privacy,
+.icon-disk_usage,
+.icon-domains,
+.icon-dynamic_dns,
+.icon-email_accounts,
+.icon-email_deliverability,
+.icon-email_disk_usage,
+.icon-email_filters,
+.icon-email_routing,
+.icon-encryption,
+.icon-error_pages,
+.icon-errors,
+.icon-feature,
+.icon-file_and_directory_restoration,
+.icon-file_manager,
+.icon-forwarders,
+.icon-ftp_accounts,
+.icon-ftp_connections,
+.icon-global_email_filters,
+.icon-greylisting,
+.icon-group,
+.icon-group_advanced,
+.icon-group_databases,
+.icon-group_domains,
+.icon-group_email,
+.icon-group_files,
+.icon-group_metrics,
+.icon-group_preferences,
+.icon-group_security,
+.icon-group_software,
+.icon-hotlink_protection,
+.icon-images,
+.icon-imunify360,
+.icon-indexes,
+.icon-ip_blocker,
+.icon-leech_protection,
+.icon-lvenodejssel,
+.icon-lvephpsel,
+.icon-lvepythonsel,
+.icon-lveresusage,
+.icon-lverubysel,
+.icon-lvewpos,
+.icon-lvexray,
+.icon-mailing_lists,
+.icon-manage_calendar_access,
+.icon-metrics_editor,
+.icon-mime_types,
+.icon-mod_security,
+.icon-multiphp_configuration,
+.icon-multiphp_ini_editor,
+.icon-multiphp_manager,
+.icon-mx_entry,
+.icon-mysql_database_wizard,
+.icon-mysql_databases,
+.icon-optimize_website,
+.icon-perl_modules,
+.icon-php,
+.icon-php_my_admin,
+.icon-php_pear_packages,
+.icon-php_pg_admin,
+.icon-postgresql_database_wizard,
+.icon-postgresql_databases,
+.icon-raw_access,
+.icon-redirects,
+.icon-remote_mysql,
+.icon-security_policy,
+.icon-site_publisher,
+.icon-site_software,
+.icon-sitebuilder,
+.icon-sitebuilder_ext,
+.icon-solr_search_index,
+.icon-ssh_access,
+.icon-ssl_tls,
+.icon-ssl_tls_unified,
+.icon-team_manager,
+.icon-terminal,
+.icon-tls_status,
+.icon-tls_wizard,
+.icon-track_delivery,
+.icon-track_dns,
+.icon-two_factor_authentication,
+.icon-user_manager,
+.icon-version_control,
+.icon-visitors,
+.icon-web_disk,
+.icon-web_host_manager,
+.icon-webalizer,
+.icon-webalizer_ftp,
+.icon-wp-toolkit,
+.icon-zone_editor,
+.icon-imunify-antivirus,
+.icon-cpanel-site-monitor,
+.icon-cpanel-wordpress-instance-manager,
+.icon-cpu_and_concurrent_connection_usage,
+.icon-mysql_manager,
+.icon-ruby_gems,
+.icon-ruby_on_rails,
+.icon-advanced_zone_editor,
+.icon-simple_zone_editor,
+.icon-cloudflare_analytics,
+.icon-createticket,
+.icon-attracta_seotools,
+.icon-addon_domains,
+.icon-subdomains,
+.icon-aliases,
+.icon-softaculous,
+.icon-accounts,
+.icon-authentication,
+.icon-ShowTickets,
+.icon-support,
+.icon-SiteLock,
+.icon-cloudflare,
+.icon-cloudflare_performance,
+.icon-cloudflare_security,
+.icon-cloudflare_status,
+.icon-cloudflare_support,
+.icon-attracta_getingoogle,
+.icon-attracta_googlewebsiteservices,
+.icon-attracta_increasewebsitetraffic,
+.icon-attracta_linkbuilding,
+.icon-attracta_one-clicksitemap,
+.icon-attracta_seotips,
+.icon-attracta_seotools-,
+.icon-enduserlve,
+.icon-letsencrypt-cpanel,
+.icon-scriptactivity,
+.icon-sitereptile,
+.icon-soft_div_icons,
+.icon-ssl_management,
+.icon-ssl_storage,
+.icon-third_party_plugins,
+.icon-virus_scanner,
+.icon-backup_restoration,
+.icon-file_restoration,
+.icon-wp_softaculous,
+.icon-kopage,
+.icon-logaholic,
+.icon-search_index,
+.icon-api_shell-,
+.icon-two_factor_authentication- { background-image: url('img/icon_spritemap.svg'); background-repeat: no-repeat; }
+
+.icon-account_preferences { background-size: 6348px 48px; background-position: -0px 0; width: 42px; height: 42px; }
+.icon-address_importer { background-size: 6348px 48px; background-position: -47px 0; width: 48px; height: 48px; }
+.icon-analog_stats { background-size: 6348px 48px; background-position: -100px 0; width: 48px; height: 48px; }
+.icon-anonymous_ftp { background-size: 6348px 48px; background-position: -153px 0; width: 48px; height: 48px; }
+.icon-apache_handlers { background-size: 6348px 48px; background-position: -206px 0; width: 48px; height: 48px; }
+.icon-apache_spam_assassin { background-size: 6348px 48px; background-position: -259px 0; width: 48px; height: 48px; }
+.icon-api_shell, .icon-api_shell- { background-size: 6348px 48px; background-position: -312px 0; width: 48px; height: 48px; }
+.icon-api_tokens { background-size: 6348px 48px; background-position: -365px 0; width: 48px; height: 48px; }
+.icon-application_manager, .icon-softaculous, .icon-soft_div_icons, .icon-wp_softaculous { background-size: 6348px 48px; background-position: -418px 0; width: 48px; height: 48px; }
+.icon-archive, .icon-ShowTickets { background-size: 6348px 48px; background-position: -471px 0; width: 48px; height: 48px; }
+.icon-autoresponders { background-size: 6348px 48px; background-position: -524px 0; width: 48px; height: 48px; }
+.icon-awstats, .icon-cloudflare_analytics, .icon-cloudflare_status, .icon-logaholic { background-size: 6348px 48px; background-position: -577px 0; width: 48px; height: 48px; }
+.icon-backup { background-size: 6348px 48px; background-position: -630px 0; width: 48px; height: 48px; }
+.icon-backup_wizard { background-size: 6348px 48px; background-position: -683px 0; width: 48px; height: 48px; }
+.icon-bandwidth { background-size: 6348px 48px; background-position: -736px 0; width: 48px; height: 48px; }
+.icon-boxtrapper { background-size: 6348px 48px; background-position: -789px 0; width: 48px; height: 48px; }
+.icon-calendar_and_contacts { background-size: 6348px 48px; background-position: -842px 0; width: 48px; height: 48px; }
+.icon-calendar_contact_management { background-size: 6348px 48px; background-position: -895px 0; width: 48px; height: 48px; }
+.icon-canary { background-size: 6348px 48px; background-position: -948px 0; width: 48px; height: 48px; }
+.icon-change_language { background-size: 6348px 48px; background-position: -1001px 0; width: 48px; height: 48px; }
+.icon-change_password { background-size: 6348px 48px; background-position: -1054px 0; width: 48px; height: 48px; }
+.icon-change_style { background-size: 6348px 48px; background-position: -1107px 0; width: 48px; height: 48px; }
+.icon-clam_av, .icon-virus_scanner { background-size: 6348px 48px; background-position: -1160px 0; width: 48px; height: 48px; }
+.icon-contact_information, .icon-support, .icon-cloudflare_support { background-size: 6348px 48px; background-position: -1213px 0; width: 48px; height: 48px; }
+.icon-contact_email { background-image: url('img/icon_spritemap.svg'); background-repeat: no-repeat; background-size: 6348px 48px; background-position: -6141px 0; width: 48px; height: 48px; }
+.icon-cpanel-koality-plugin, .icon-cpanel-site-monitor { background-size: 6348px 48px; background-position: -1266px 0; width: 48px; height: 48px; }
+.icon-cpanel-sitejet-plugin, .icon-sitebuilder, .icon-sitereptile, .icon-kopage { background-size: 6348px 48px; background-position: -1319px 0; width: 48px; height: 48px; }
+.icon-cpanel-socialbee-plugin { background-size: 6348px 48px; background-position: -1372px 0; width: 48px; height: 48px; }
+.icon-cron_jobs { background-size: 6348px 48px; background-position: -1425px 0; width: 48px; height: 48px; }
+.icon-default_address { background-size: 6348px 48px; background-position: -1478px 0; width: 48px; height: 48px; }
+.icon-directory_privacy { background-size: 6348px 48px; background-position: -1531px 0; width: 48px; height: 48px; }
+.icon-disk_usage { background-size: 6348px 48px; background-position: -1584px 0; width: 48px; height: 48px; }
+.icon-domains { background-size: 6348px 48px; background-position: -1637px 0; width: 48px; height: 48px; }
+.icon-subdomains { background-size: 6348px 48px; background-position: -6247px 0; width: 48px; height: 48px; }
+.icon-aliases { background-size: 6348px 48px; background-position: -6300px 0; width: 48px; height: 48px; }
+.icon-addon_domains { background-size: 6348px 48px; background-position: -6194px 0; width: 48px; height: 48px; }
+.icon-dynamic_dns { background-size: 6348px 48px; background-position: -1690px 0; width: 48px; height: 48px; }
+.icon-email_accounts, .icon-accounts { background-size: 6348px 48px; background-position: -1743px 0; width: 48px; height: 48px; }
+.icon-email_deliverability { background-size: 6348px 48px; background-position: -1796px 0; width: 48px; height: 48px; }
+.icon-email_disk_usage { background-size: 6348px 48px; background-position: -1849px 0; width: 48px; height: 48px; }
+.icon-email_filters { background-size: 6348px 48px; background-position: -1902px 0; width: 48px; height: 48px; }
+.icon-email_routing { background-size: 6348px 48px; background-position: -1955px 0; width: 48px; height: 48px; }
+.icon-encryption { background-size: 6348px 48px; background-position: -2008px 0; width: 48px; height: 48px; }
+.icon-error_pages { background-size: 6348px 48px; background-position: -2061px 0; width: 48px; height: 48px; }
+.icon-errors { background-size: 6348px 48px; background-position: -2114px 0; width: 48px; height: 48px; }
+.icon-feature { background-size: 6348px 48px; background-position: -2167px 0; width: 48px; height: 48px; }
+.icon-file_and_directory_restoration, .icon-backup_restoration, .icon-file_restoration { background-size: 6348px 48px; background-position: -2220px 0; width: 48px; height: 48px; }
+.icon-file_manager { background-size: 6348px 48px; background-position: -2273px 0; width: 48px; height: 48px; }
+.icon-forwarders { background-size: 6348px 48px; background-position: -2326px 0; width: 48px; height: 48px; }
+.icon-ftp_accounts { background-size: 6348px 48px; background-position: -2379px 0; width: 48px; height: 48px; }
+.icon-ftp_connections { background-size: 6348px 48px; background-position: -2432px 0; width: 48px; height: 48px; }
+.icon-global_email_filters { background-size: 6348px 48px; background-position: -2485px 0; width: 48px; height: 48px; }
+.icon-greylisting { background-size: 6348px 48px; background-position: -2538px 0; width: 48px; height: 48px; }
+.icon-group { background-size: 6348px 48px; background-position: -2591px 0; width: 32px; height: 32px; }
+.icon-group_advanced { background-size: 6348px 48px; background-position: -2628px 0; width: 32px; height: 32px; }
+.icon-group_databases { background-size: 6348px 48px; background-position: -2665px 0; width: 32px; height: 32px; }
+.icon-group_domains { background-size: 6348px 48px; background-position: -2702px 0; width: 32px; height: 32px; }
+.icon-group_email { background-size: 6348px 48px; background-position: -2739px 0; width: 32px; height: 32px; }
+.icon-group_files { background-size: 6348px 48px; background-position: -2776px 0; width: 32px; height: 32px; }
+.icon-group_metrics { background-size: 6348px 48px; background-position: -2813px 0; width: 32px; height: 32px; }
+.icon-group_preferences { background-size: 6348px 48px; background-position: -2850px 0; width: 32px; height: 32px; }
+.icon-group_security { background-size: 6348px 48px; background-position: -2887px 0; width: 32px; height: 32px; }
+.icon-group_software { background-size: 6348px 48px; background-position: -2924px 0; width: 32px; height: 32px; }
+.icon-hotlink_protection { background-size: 6348px 48px; background-position: -2961px 0; width: 48px; height: 48px; }
+.icon-images { background-size: 6348px 48px; background-position: -3014px 0; width: 48px; height: 48px; }
+.icon-imunify360, .icon-imunify-antivirus { background-size: 6348px 48px; background-position: -3067px 0; width: 48px; height: 48px; }
+.icon-indexes, .icon-search_index { background-size: 6348px 48px; background-position: -3120px 0; width: 48px; height: 48px; }
+.icon-ip_blocker { background-size: 6348px 48px; background-position: -3173px 0; width: 48px; height: 48px; }
+.icon-leech_protection { background-size: 6348px 48px; background-position: -3226px 0; width: 48px; height: 48px; }
+.icon-lvenodejssel { background-size: 6348px 48px; background-position: -3279px 0; width: 48px; height: 48px; }
+.icon-lvephpsel { background-size: 6348px 48px; background-position: -3332px 0; width: 48px; height: 48px; }
+.icon-lvepythonsel { background-size: 6348px 48px; background-position: -3385px 0; width: 48px; height: 48px; }
+.icon-lveresusage, .icon-cpu_and_concurrent_connection_usage, .icon-enduserlve { background-size: 6348px 48px; background-position: -3438px 0; width: 48px; height: 48px; }
+.icon-lverubysel, .icon-ruby_gems, .icon-ruby_on_rails { background-size: 6348px 48px; background-position: -3491px 0; width: 48px; height: 48px; }
+.icon-lvewpos { background-size: 6348px 48px; background-position: -3544px 0; width: 48px; height: 48px; }
+.icon-lvexray { background-size: 6348px 48px; background-position: -3597px 0; width: 48px; height: 48px; }
+.icon-mailing_lists { background-size: 6348px 48px; background-position: -3650px 0; width: 48px; height: 48px; }
+.icon-manage_calendar_access { background-size: 6348px 48px; background-position: -3703px 0; width: 48px; height: 48px; }
+.icon-metrics_editor { background-size: 6348px 48px; background-position: -3756px 0; width: 48px; height: 48px; }
+.icon-mime_types { background-size: 6348px 48px; background-position: -3809px 0; width: 48px; height: 48px; }
+.icon-mod_security { background-size: 6348px 48px; background-position: -3862px 0; width: 48px; height: 48px; }
+.icon-multiphp_configuration { background-size: 6348px 48px; background-position: -3915px 0; width: 48px; height: 48px; }
+.icon-multiphp_ini_editor { background-size: 6348px 48px; background-position: -3968px 0; width: 48px; height: 48px; }
+.icon-multiphp_manager { background-size: 6348px 48px; background-position: -4021px 0; width: 48px; height: 48px; }
+.icon-mx_entry { background-size: 6348px 48px; background-position: -4074px 0; width: 48px; height: 48px; }
+.icon-mysql_database_wizard { background-size: 6348px 48px; background-position: -4127px 0; width: 48px; height: 48px; }
+.icon-mysql_databases, .icon-mysql_manager { background-size: 6348px 48px; background-position: -4180px 0; width: 48px; height: 48px; }
+.icon-optimize_website, .icon-attracta_seotools, .icon-cloudflare_performance, .icon-attracta_getingoogle, .icon-attracta_googlewebsiteservices, .icon-attracta_increasewebsitetraffic, .icon-attracta_linkbuilding, .icon-attracta_one-clicksitemap, .icon-attracta_seotips, .icon-attracta_seotools- { background-size: 6348px 48px; background-position: -4233px 0; width: 48px; height: 48px; }
+.icon-perl_modules { background-size: 6348px 48px; background-position: -4286px 0; width: 48px; height: 48px; }
+.icon-php { background-size: 6348px 48px; background-position: -4339px 0; width: 48px; height: 48px; }
+.icon-php_my_admin { background-size: 6348px 48px; background-position: -4392px 0; width: 48px; height: 48px; }
+.icon-php_pear_packages { background-size: 6348px 48px; background-position: -4445px 0; width: 48px; height: 48px; }
+.icon-php_pg_admin { background-size: 6348px 48px; background-position: -4498px 0; width: 48px; height: 48px; }
+.icon-postgresql_database_wizard { background-size: 6348px 48px; background-position: -4551px 0; width: 48px; height: 48px; }
+.icon-postgresql_databases { background-size: 6348px 48px; background-position: -4604px 0; width: 48px; height: 48px; }
+.icon-raw_access, .icon-scriptactivity { background-size: 6348px 48px; background-position: -4657px 0; width: 48px; height: 48px; }
+.icon-redirects { background-size: 6348px 48px; background-position: -4710px 0; width: 48px; height: 48px; }
+.icon-remote_mysql { background-size: 6348px 48px; background-position: -4763px 0; width: 48px; height: 48px; }
+.icon-security_policy, .icon-SiteLock, .icon-cloudflare_security { background-size: 6348px 48px; background-position: -4816px 0; width: 48px; height: 48px; }
+.icon-site_publisher { background-size: 6348px 48px; background-position: -4869px 0; width: 48px; height: 48px; }
+.icon-site_software, .icon-third_party_plugins { background-size: 6348px 48px; background-position: -4922px 0; width: 48px; height: 48px; }
+.icon-sitebuilder_ext { background-size: 6348px 48px; background-position: -5028px 0; width: 48px; height: 48px; }
+.icon-solr_search_index { background-size: 6348px 48px; background-position: -5081px 0; width: 48px; height: 48px; }
+.icon-ssh_access { background-size: 6348px 48px; background-position: -5134px 0; width: 48px; height: 48px; }
+.icon-ssl_tls, .icon-letsencrypt-cpanel, .icon-ssl_management { background-size: 6348px 48px; background-position: -5187px 0; width: 48px; height: 48px; }
+.icon-ssl_tls_unified, .icon-ssl_storage { background-size: 6348px 48px; background-position: -5240px 0; width: 48px; height: 48px; }
+.icon-team_manager, .icon-createticket { background-size: 6348px 48px; background-position: -5293px 0; width: 48px; height: 48px; }
+.icon-terminal { background-size: 6348px 48px; background-position: -5346px 0; width: 48px; height: 48px; }
+.icon-tls_status { background-size: 6348px 48px; background-position: -5399px 0; width: 48px; height: 48px; }
+.icon-tls_wizard { background-size: 6348px 48px; background-position: -5452px 0; width: 48px; height: 48px; }
+.icon-track_delivery { background-size: 6348px 48px; background-position: -5505px 0; width: 48px; height: 48px; }
+.icon-track_dns, .icon-cloudflare { background-size: 6348px 48px; background-position: -5558px 0; width: 48px; height: 48px; }
+.icon-two_factor_authentication, .icon-authentication, .icon-two_factor_authentication- { background-size: 6348px 48px; background-position: -5611px 0; width: 48px; height: 48px; }
+.icon-user_manager { background-size: 6348px 48px; background-position: -5664px 0; width: 48px; height: 48px; }
+.icon-version_control { background-size: 6348px 48px; background-position: -5717px 0; width: 48px; height: 48px; }
+.icon-visitors { background-size: 6348px 48px; background-position: -5770px 0; width: 48px; height: 48px; }
+.icon-web_disk { background-size: 6348px 48px; background-position: -5823px 0; width: 48px; height: 48px; }
+.icon-web_host_manager { background-size: 6348px 48px; background-position: -5876px 0; width: 48px; height: 48px; }
+.icon-webalizer { background-size: 6348px 48px; background-position: -5929px 0; width: 48px; height: 48px; }
+.icon-webalizer_ftp { background-size: 6348px 48px; background-position: -5982px 0; width: 48px; height: 48px; }
+.icon-wp-toolkit, .icon-cpanel-wordpress-instance-manager { background-size: 6348px 48px; background-position: -6035px 0; width: 48px; height: 48px; }
+.icon-zone_editor, .icon-advanced_zone_editor, .icon-simple_zone_editor { background-size: 6348px 48px; background-position: -6088px 0; width: 48px; height: 48px; }
+
+/* === Jupiter integration === */
+html body.jp .jp-tool-icon > i { display: none !important; }
+html body.jp .jp-tool-link[href] .jp-tool-icon { display: inline-flex !important; }
+html body.jp .jp-tool-grid .jp-tool .jp-tool-link[href*="option=passwordchange"] .jp-tool-icon { background-image:url('img/icon_spritemap.svg') !important; background-repeat:no-repeat !important; background-size:6348px 48px !important; background-position:-1054px 0 !important; width:48px !important; height:48px !important; font-size:0 !important; line-height:0 !important; }
+html body.jp .jp-tool-grid .jp-tool .jp-tool-link[href*="option=changelanguage"] .jp-tool-icon { background-image:url('img/icon_spritemap.svg') !important; background-repeat:no-repeat !important; background-size:6348px 48px !important; background-position:-1001px 0 !important; width:48px !important; height:48px !important; font-size:0 !important; line-height:0 !important; }
+html body.jp .jp-tool-grid .jp-tool .jp-tool-link[href*="option=changeemail"] .jp-tool-icon { background-image:url('img/icon_spritemap.svg') !important; background-repeat:no-repeat !important; background-size:6348px 48px !important; background-position:-6141px 0 !important; width:48px !important; height:48px !important; font-size:0 !important; line-height:0 !important; }
+html body.jp .jp-tool-grid .jp-tool .jp-tool-link[href*="option=gettingstarted"] .jp-tool-icon { background-image:url('img/icon_spritemap.svg') !important; background-repeat:no-repeat !important; background-size:6348px 48px !important; background-position:-683px 0 !important; width:48px !important; height:48px !important; font-size:0 !important; line-height:0 !important; }
+html body.jp .jp-tool-grid .jp-tool .jp-tool-link[href*="option=upgrade&"] .jp-tool-icon { background-image:url('img/icon_spritemap.svg') !important; background-repeat:no-repeat !important; background-size:6348px 48px !important; background-position:-2167px 0 !important; width:48px !important; height:48px !important; font-size:0 !important; line-height:0 !important; }
+html body.jp .jp-tool-grid .jp-tool .jp-tool-link[href*="option=accountsettings"] .jp-tool-icon { background-image:url('img/icon_spritemap.svg') !important; background-repeat:no-repeat !important; background-size:6348px 48px !important; background-position:-5664px 0 !important; width:48px !important; height:48px !important; font-size:0 !important; line-height:0 !important; }
+html body.jp .jp-tool-grid .jp-tool .jp-tool-link[href*="filemanager.ai"] .jp-tool-icon { background-image:url('img/icon_spritemap.svg') !important; background-repeat:no-repeat !important; background-size:6348px 48px !important; background-position:-2273px 0 !important; width:48px !important; height:48px !important; font-size:0 !important; line-height:0 !important; }
+html body.jp .jp-tool-grid .jp-tool .jp-tool-link[href*="option=protectedfolders"] .jp-tool-icon { background-image:url('img/icon_spritemap.svg') !important; background-repeat:no-repeat !important; background-size:6348px 48px !important; background-position:-1531px 0 !important; width:48px !important; height:48px !important; font-size:0 !important; line-height:0 !important; }
+html body.jp .jp-tool-grid .jp-tool .jp-tool-link[href*="option=diskspace"] .jp-tool-icon { background-image:url('img/icon_spritemap.svg') !important; background-repeat:no-repeat !important; background-size:6348px 48px !important; background-position:-1584px 0 !important; width:48px !important; height:48px !important; font-size:0 !important; line-height:0 !important; }
+html body.jp .jp-tool-grid .jp-tool .jp-tool-link[href*="option=ftpsettings"] .jp-tool-icon { background-image:url('img/icon_spritemap.svg') !important; background-repeat:no-repeat !important; background-size:6348px 48px !important; background-position:-2379px 0 !important; width:48px !important; height:48px !important; font-size:0 !important; line-height:0 !important; }
+html body.jp .jp-tool-grid .jp-tool .jp-tool-link[href*="option=ftpclients"] .jp-tool-icon { background-image:url('img/icon_spritemap.svg') !important; background-repeat:no-repeat !important; background-size:6348px 48px !important; background-position:-2432px 0 !important; width:48px !important; height:48px !important; font-size:0 !important; line-height:0 !important; }
+html body.jp .jp-tool-grid .jp-tool .jp-tool-link[href*="option=backup&"] .jp-tool-icon { background-image:url('img/icon_spritemap.svg') !important; background-repeat:no-repeat !important; background-size:6348px 48px !important; background-position:-630px 0 !important; width:48px !important; height:48px !important; font-size:0 !important; line-height:0 !important; }
+html body.jp .jp-tool-grid .jp-tool .jp-tool-link[href*="option=pma&"] .jp-tool-icon { background-image:url('img/icon_spritemap.svg') !important; background-repeat:no-repeat !important; background-size:6348px 48px !important; background-position:-4392px 0 !important; width:48px !important; height:48px !important; font-size:0 !important; line-height:0 !important; }
+html body.jp .jp-tool-grid .jp-tool .jp-tool-link[href*="option=mysql&"] .jp-tool-icon { background-image:url('img/icon_spritemap.svg') !important; background-repeat:no-repeat !important; background-size:6348px 48px !important; background-position:-4180px 0 !important; width:48px !important; height:48px !important; font-size:0 !important; line-height:0 !important; }
+html body.jp .jp-tool-grid .jp-tool .jp-tool-link[href*="option=remotemysql&"] .jp-tool-icon { background-image:url('img/icon_spritemap.svg') !important; background-repeat:no-repeat !important; background-size:6348px 48px !important; background-position:-4763px 0 !important; width:48px !important; height:48px !important; font-size:0 !important; line-height:0 !important; }
+html body.jp .jp-tool-grid .jp-tool .jp-tool-link[href*="option=psql&"] .jp-tool-icon { background-image:url('img/icon_spritemap.svg') !important; background-repeat:no-repeat !important; background-size:6348px 48px !important; background-position:-4604px 0 !important; width:48px !important; height:48px !important; font-size:0 !important; line-height:0 !important; }
+html body.jp .jp-tool-grid .jp-tool .jp-tool-link[href*="option=domains&"] .jp-tool-icon { background-image:url('img/icon_spritemap.svg') !important; background-repeat:no-repeat !important; background-size:6348px 48px !important; background-position:-6194px 0 !important; width:48px !important; height:48px !important; font-size:0 !important; line-height:0 !important; }
+html body.jp .jp-tool-grid .jp-tool .jp-tool-link[href*="option=subdomains&"] .jp-tool-icon { background-image:url('img/icon_spritemap.svg') !important; background-repeat:no-repeat !important; background-size:6348px 48px !important; background-position:-6247px 0 !important; width:48px !important; height:48px !important; font-size:0 !important; line-height:0 !important; }
+html body.jp .jp-tool-grid .jp-tool .jp-tool-link[href*="option=parked&"] .jp-tool-icon { background-image:url('img/icon_spritemap.svg') !important; background-repeat:no-repeat !important; background-size:6348px 48px !important; background-position:-6300px 0 !important; width:48px !important; height:48px !important; font-size:0 !important; line-height:0 !important; }
+html body.jp .jp-tool-grid .jp-tool .jp-tool-link[href*="option=redirect&"] .jp-tool-icon { background-image:url('img/icon_spritemap.svg') !important; background-repeat:no-repeat !important; background-size:6348px 48px !important; background-position:-4710px 0 !important; width:48px !important; height:48px !important; font-size:0 !important; line-height:0 !important; }
+html body.jp .jp-tool-grid .jp-tool .jp-tool-link[href*="option=emailaccounts&"] .jp-tool-icon { background-image:url('img/icon_spritemap.svg') !important; background-repeat:no-repeat !important; background-size:6348px 48px !important; background-position:-1743px 0 !important; width:48px !important; height:48px !important; font-size:0 !important; line-height:0 !important; }
+html body.jp .jp-tool-grid .jp-tool .jp-tool-link[href*="option=emailforwarder&"] .jp-tool-icon { background-image:url('img/icon_spritemap.svg') !important; background-repeat:no-repeat !important; background-size:6348px 48px !important; background-position:-2326px 0 !important; width:48px !important; height:48px !important; font-size:0 !important; line-height:0 !important; }
+html body.jp .jp-tool-grid .jp-tool .jp-tool-link[href*="option=mxrecords&"] .jp-tool-icon { background-image:url('img/icon_spritemap.svg') !important; background-repeat:no-repeat !important; background-size:6348px 48px !important; background-position:-4074px 0 !important; width:48px !important; height:48px !important; font-size:0 !important; line-height:0 !important; }
+html body.jp .jp-tool-grid .jp-tool .jp-tool-link[href*="option=spfrecords&"] .jp-tool-icon { background-image:url('img/icon_spritemap.svg') !important; background-repeat:no-repeat !important; background-size:6348px 48px !important; background-position:-1955px 0 !important; width:48px !important; height:48px !important; font-size:0 !important; line-height:0 !important; }
+html body.jp .jp-tool-grid .jp-tool .jp-tool-link[href$="option=emailaccounts"] .jp-tool-icon { background-image:url('img/icon_spritemap.svg') !important; background-repeat:no-repeat !important; background-size:6348px 48px !important; background-position:-1796px 0 !important; width:48px !important; height:48px !important; font-size:0 !important; line-height:0 !important; }
+html body.jp .jp-tool-grid .jp-tool .jp-tool-link[href*="option=stats2&"] .jp-tool-icon { background-image:url('img/icon_spritemap.svg') !important; background-repeat:no-repeat !important; background-size:6348px 48px !important; background-position:-577px 0 !important; width:48px !important; height:48px !important; font-size:0 !important; line-height:0 !important; }
+html body.jp .jp-tool-grid .jp-tool .jp-tool-link[href*="option=errorlogchoose&"] .jp-tool-icon { background-image:url('img/icon_spritemap.svg') !important; background-repeat:no-repeat !important; background-size:6348px 48px !important; background-position:-2114px 0 !important; width:48px !important; height:48px !important; font-size:0 !important; line-height:0 !important; }
+html body.jp .jp-tool-grid .jp-tool .jp-tool-link[href*="option=phpconfig&"] .jp-tool-icon { background-image:url('img/icon_spritemap.svg') !important; background-repeat:no-repeat !important; background-size:6348px 48px !important; background-position:-4339px 0 !important; width:48px !important; height:48px !important; font-size:0 !important; line-height:0 !important; }
+html body.jp .jp-tool-grid .jp-tool .jp-tool-link[href*="option=accesslogchoose&"] .jp-tool-icon { background-image:url('img/icon_spritemap.svg') !important; background-repeat:no-repeat !important; background-size:6348px 48px !important; background-position:-4657px 0 !important; width:48px !important; height:48px !important; font-size:0 !important; line-height:0 !important; }
+html body.jp .jp-tool-grid .jp-tool .jp-tool-link[href*="option=deny_ip&"] .jp-tool-icon { background-image:url('img/icon_spritemap.svg') !important; background-repeat:no-repeat !important; background-size:6348px 48px !important; background-position:-3173px 0 !important; width:48px !important; height:48px !important; font-size:0 !important; line-height:0 !important; }
+html body.jp .jp-tool-grid .jp-tool .jp-tool-link[href*="option=ssl&"] .jp-tool-icon { background-image:url('img/icon_spritemap.svg') !important; background-repeat:no-repeat !important; background-size:6348px 48px !important; background-position:-5187px 0 !important; width:48px !important; height:48px !important; font-size:0 !important; line-height:0 !important; }
+html body.jp .jp-tool-grid .jp-tool .jp-tool-link[href*="option=sitebuilder&"] .jp-tool-icon { background-image:url('img/icon_spritemap.svg') !important; background-repeat:no-repeat !important; background-size:6348px 48px !important; background-position:-1319px 0 !important; width:48px !important; height:48px !important; font-size:0 !important; line-height:0 !important; }
+html body.jp .jp-tool-grid .jp-tool .jp-tool-link[href*="option=installer&"] .jp-tool-icon { background-image:url('img/icon_spritemap.svg') !important; background-repeat:no-repeat !important; background-size:6348px 48px !important; background-position:-418px 0 !important; width:48px !important; height:48px !important; font-size:0 !important; line-height:0 !important; }
+html body.jp .jp-tool-grid .jp-tool .jp-tool-link[href*="option=seotools&"] .jp-tool-icon { background-image:url('img/icon_spritemap.svg') !important; background-repeat:no-repeat !important; background-size:6348px 48px !important; background-position:-4233px 0 !important; width:48px !important; height:48px !important; font-size:0 !important; line-height:0 !important; }
+html body.jp .jp-tool-grid .jp-tool .jp-tool-link[href*="option=phpchangeconfig&"] .jp-tool-icon { background-image:url('img/icon_spritemap.svg') !important; background-repeat:no-repeat !important; background-size:6348px 48px !important; background-position:-3915px 0 !important; width:48px !important; height:48px !important; font-size:0 !important; line-height:0 !important; }
+html body.jp .jp-tool-grid .jp-tool .jp-tool-link[href*="option=setphpversion&"] .jp-tool-icon { background-image:url('img/icon_spritemap.svg') !important; background-repeat:no-repeat !important; background-size:6348px 48px !important; background-position:-3332px 0 !important; width:48px !important; height:48px !important; font-size:0 !important; line-height:0 !important; }
+html body.jp .jp-tool-grid .jp-tool .jp-tool-link[href*="option=ecommerce&"] .jp-tool-icon { background-image:url('img/icon_spritemap.svg') !important; background-repeat:no-repeat !important; background-size:6348px 48px !important; background-position:-5929px 0 !important; width:48px !important; height:48px !important; font-size:0 !important; line-height:0 !important; }
+html body.jp .jp-tool-grid .jp-tool .jp-tool-link[href*="option=cron&"] .jp-tool-icon { background-image:url('img/icon_spritemap.svg') !important; background-repeat:no-repeat !important; background-size:6348px 48px !important; background-position:-1425px 0 !important; width:48px !important; height:48px !important; font-size:0 !important; line-height:0 !important; }
+html body.jp .jp-tool-grid .jp-tool .jp-tool-link[href*="option=cnamerecords&"] .jp-tool-icon { background-image:url('img/icon_spritemap.svg') !important; background-repeat:no-repeat !important; background-size:6348px 48px !important; background-position:-6088px 0 !important; width:48px !important; height:48px !important; font-size:0 !important; line-height:0 !important; }
+html body.jp .jp-tool-grid .jp-tool .jp-tool-link[href*="option=errorpages&"] .jp-tool-icon { background-image:url('img/icon_spritemap.svg') !important; background-repeat:no-repeat !important; background-size:6348px 48px !important; background-position:-2061px 0 !important; width:48px !important; height:48px !important; font-size:0 !important; line-height:0 !important; }
+html body.jp .jp-tool-grid .jp-tool .jp-tool-link[href*="option=tutorialdomain&"] .jp-tool-icon { background-image:url('img/icon_spritemap.svg') !important; background-repeat:no-repeat !important; background-size:6348px 48px !important; background-position:-1637px 0 !important; width:48px !important; height:48px !important; font-size:0 !important; line-height:0 !important; }
+html body.jp .jp-tool-grid .jp-tool .jp-tool-link[href*="tutorials.securesignup"] .jp-tool-icon { background-image:url('img/icon_spritemap.svg') !important; background-repeat:no-repeat !important; background-size:6348px 48px !important; background-position:-3120px 0 !important; width:48px !important; height:48px !important; font-size:0 !important; line-height:0 !important; }
+html body.jp .jp-tool-grid .jp-tool .jp-tool-link[href*="byet.net"] .jp-tool-icon { background-image:url('img/icon_spritemap.svg') !important; background-repeat:no-repeat !important; background-size:6348px 48px !important; background-position:-1266px 0 !important; width:48px !important; height:48px !important; font-size:0 !important; line-height:0 !important; }
+html body.jp .jp-tool-grid .jp-tool .jp-tool-link[href*="option=supportnewticket"] .jp-tool-icon { background-image:url('img/icon_spritemap.svg') !important; background-repeat:no-repeat !important; background-size:6348px 48px !important; background-position:-5293px 0 !important; width:48px !important; height:48px !important; font-size:0 !important; line-height:0 !important; }
+html body.jp .jp-tool-grid .jp-tool .jp-tool-link[href*="option=supportopentickets"] .jp-tool-icon { background-image:url('img/icon_spritemap.svg') !important; background-repeat:no-repeat !important; background-size:6348px 48px !important; background-position:-1213px 0 !important; width:48px !important; height:48px !important; font-size:0 !important; line-height:0 !important; }
+html body.jp .jp-tool-grid .jp-tool .jp-tool-link[href*="option=supportclosedtickets"] .jp-tool-icon { background-image:url('img/icon_spritemap.svg') !important; background-repeat:no-repeat !important; background-size:6348px 48px !important; background-position:-471px 0 !important; width:48px !important; height:48px !important; font-size:0 !important; line-height:0 !important; }
+
+/* Jupiter category header icons */
+html body.jp .jp-card-icon {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  flex: none !important;
+  width: 32px !important;
+  height: 32px !important;
+  background-image: url('img/icon_spritemap.svg');
+  background-repeat: no-repeat;
+  background-size: 6348px 48px;
+}
+html body.jp .jp-card-icon > i { display: none !important; }
+html body.jp #jp-group-domainsearch .jp-card-icon { background-position: -2702px 0; }
+html body.jp #jp-group-preferences .jp-card-icon { background-position: -2850px 0; }
+html body.jp #jp-group-files .jp-card-icon { background-position: -2776px 0; }
+html body.jp #jp-group-databases .jp-card-icon { background-position: -2665px 0; }
+html body.jp #jp-group-domains .jp-card-icon { background-position: -2702px 0; }
+html body.jp #jp-group-email .jp-card-icon { background-position: -2739px 0; }
+html body.jp #jp-group-metrics .jp-card-icon { background-position: -2813px 0; }
+html body.jp #jp-group-security .jp-card-icon { background-position: -2887px 0; }
+html body.jp #jp-group-software .jp-card-icon { background-position: -2924px 0; }
+html body.jp #jp-group-advanced .jp-card-icon { background-position: -2628px 0; }
+html body.jp #jp-group-soft_div .jp-card-icon { background-position: -2591px 0; }
+html body.jp #jp-group-support .jp-card-icon {
+  background-size: 4232px 32px;
+  background-position: -3528.67px 0;
+}

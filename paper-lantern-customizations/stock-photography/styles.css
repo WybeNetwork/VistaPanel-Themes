@@ -1,0 +1,239 @@
+@import url('../../default/paper-lantern/styles.css');
+@import url('icon_spritemap.css');
+@import url(//fonts.googleapis.com/css?family=Source+Sans+Pro:200,400);
+/* The MIT License (MIT) Copyright (c) 2014 cPanel, Inc. - for more information about the licensing of this document, please review the LICENSE.md file in the project root */
+
+b, strong, label {font-weight:500;}
+
+header .navbar-header .navbar-brand .brand-name {font-weight:200;}
+
+body {
+	background: url(buildings-high-rise-manhattan-2324.jpg) no-repeat center center fixed;
+	/* SOURCE: http://www.pexels.com/photo/2324/ photo by Philipp Henzler, unsplash.com */
+	-webkit-background-size: cover;
+	-moz-background-size: cover;
+	-o-background-size: cover;
+	background-size: cover;
+	padding-top:0;
+	font-family: 'Source Sans Pro', sans-serif;
+	font-weight:400;
+}
+
+#quickLinks {
+	display:none;
+	margin-bottom:0;
+	background:none;
+	border:0;
+}
+
+#content {
+	background:rgba(255,255,255,0.9);
+	margin-top:20px;
+	padding-top:20px;
+	-webkit-box-shadow: 10px 10px 95px -2px rgba(0,0,0,1);
+	-moz-box-shadow: 10px 10px 95px -2px rgba(0,0,0,1);
+	box-shadow: 10px 10px 95px -2px rgba(0,0,0,1);
+	-webkit-border-radius: 3px;
+	-moz-border-radius: 3px;
+	border-radius: 3px;
+}
+#-group iframe {
+    width: 100%;
+}
+.navbar, footer {
+	background:none;
+	border:none;
+	margin-bottom:0;
+}
+header .navbar-fixed-top {
+	position:relative;
+	top:inherit;
+	width:inherit;
+	margin-top:10px;
+}
+.cellbox-header {
+	background:none;
+}
+header .brand-name {
+	color:white;
+}
+.navbar-preferences {
+	margin-top:8px;
+	margin-right:-17px;
+}
+.btn, button, .btn-default, .btn-default[disabled] {
+	border: none;
+	box-shadow: none;
+	-webkit-box-shadow: none;
+}
+footer .navbar-nav>li>a {
+	color:white;
+}
+.nav>li>a:hover, .nav>li>a:focus {
+	background:none;
+}
+
+/* === Jupiter theme options and extras === */
+:root, :root[data-theme="light"], :root[data-theme="dark"], html[data-theme] {
+  --vpt-topbar-h: 50px;
+  --vpt-brand-w: 210px;
+  --vpt-brand-justify: flex-start;
+  --vpt-brand-logo-h: 42px;
+  --vpt-brand-bg: transparent;
+  --vpt-brand-text: #ffffff;
+  --vpt-brand-mobile-bg: rgba(0,0,0,.38);
+  --vpt-body-bg: #333333 url("buildings-high-rise-manhattan-2324.jpg");
+  --vpt-body-font: "Source Sans Pro", sans-serif;
+  --vpt-heading-font: "Open Sans", sans-serif;
+  --vpt-body-font-size: 14px;
+  --vpt-body-weight: 400;
+  --vpt-body-text: #333333;
+  --vpt-heading: #0a2540;
+  --vpt-muted: #7b858c;
+  --vpt-subtle: #999999;
+  --vpt-link: #428bca;
+  --vpt-link-hover: #ff6c2c;
+  --vpt-link-hover-decoration: none;
+  --vpt-accent: #ff6c2c;
+  --vpt-primary: #ff6c2c;
+  --vpt-primary-hover: #dd370a;
+  --vpt-primary-soft: #fff1ea;
+  --vpt-on-primary: #ffffff;
+  --vpt-surface: #ffffff;
+  --vpt-surface2: #f5f5f5;
+  --vpt-surface3: #eeeeee;
+  --vpt-border: #dddddd;
+  --vpt-card-border: #dddddd;
+  --vpt-card-border-decl: 1px solid #cccccc;
+  --vpt-card-border-color: #cccccc;
+  --vpt-border-strong: #bbbbbb;
+  --vpt-control-border: #cccccc;
+  --vpt-selection-bg: #cce2ff;
+  --vpt-selection-text: rgba(0,0,0,.87);
+  --vpt-side-bg: rgba(255,255,255,.94);
+  --vpt-side-border: #dadada;
+  --vpt-side-text: #777777;
+  --vpt-side-hover-text: #293a4a;
+  --vpt-side-hover-bg: #ffffff;
+  --vpt-side-active-text: #293a4a;
+  --vpt-side-active-bg: transparent;
+  --vpt-side-active-border-left: 0;
+  --vpt-side-shadow: none;
+  --vpt-side-text-strong: #293a4a;
+  --vpt-topbar-bg: rgba(0,0,0,.38);
+  --vpt-topbar-text: #ffffff;
+  --vpt-topbar-border: 0;
+  --vpt-topbar-shadow: none;
+  --vpt-topbar-divider: rgba(255,255,255,.25);
+  --vpt-topbar-hover-bg: transparent;
+  --vpt-topbar-placeholder: #f0f0f0;
+  --vpt-topbar-search-focus-bg: rgba(255,255,255,.15);
+  --vpt-menu-bg: #ffffff;
+  --vpt-menu-hover-bg: #f5f5f5;
+  --vpt-menu-hover-text: #ff6c2c;
+  --vpt-card-bg: rgba(255,255,255,.92);
+  --vpt-card-radius: 3px;
+  --vpt-card-shadow: 0 6px 25px rgba(0,0,0,.45);
+  --vpt-card-hover-bg: rgba(255,255,255,.92);
+  --vpt-card-hover-border: #cccccc;
+  --vpt-card-hover-shadow: 0 6px 25px rgba(0,0,0,.45);
+  --vpt-card-header-bg: rgba(41,58,74,.95);
+  --vpt-card-header-text: #ffffff;
+  --vpt-card-header-border: 1px solid #293a4a;
+  --vpt-card-header-padding: 10px 15px;
+  --vpt-card-title-size: 14px;
+  --vpt-card-title-weight: 400;
+  --vpt-card-title-transform: uppercase;
+  --vpt-card-toggle-color: #ffffff;
+  --vpt-card-body-padding: 15px;
+  --vpt-info-title-bg: rgba(41,58,74,.95);
+  --vpt-info-title-color: #ffffff;
+  --vpt-tile-bg: transparent;
+  --vpt-tile-border: 0;
+  --vpt-tile-radius: 0;
+  --vpt-tile-text: #428bca;
+  --vpt-tile-icon: #4f5860;
+  --vpt-tile-hover-bg: rgba(66,139,202,.06);
+  --vpt-tile-hover-border: 0;
+  --vpt-tile-hover-text: #ff6c2c;
+  --vpt-tile-hover-icon: #ff6c2c;
+  --vpt-tile-gap: 6px;
+  --vpt-tile-min-h: 58px;
+  --vpt-tile-padding: 8px 10px;
+  --vpt-tile-font-size: 14px;
+  --vpt-tile-direction: row;
+  --vpt-tile-align: center;
+  --vpt-tile-justify: flex-start;
+  --vpt-tile-text-align: left;
+  --vpt-tile-icon-w: 42px;
+  --vpt-tile-icon-h: 42px;
+  --vpt-tile-icon-size: 32px;
+  --vpt-tile-inner-gap: 10px;
+  --vpt-tool-icon-display: inline-flex;
+  --vpt-tool-grid-cols: repeat(auto-fill, minmax(210px, 1fr));
+  --vpt-input-bg: #ffffff;
+  --vpt-input-border: #cccccc;
+  --vpt-input-text: #333333;
+  --vpt-input-radius: 4px;
+  --vpt-input-height: 34px;
+  --vpt-input-placeholder: #999999;
+  --vpt-btn-radius: 4px;
+  --vpt-btn-weight: 400;
+  --vpt-btn-border-width: 1px;
+  --vpt-btn-shadow: none;
+  --vpt-btn-transform: none;
+  --vpt-btn-height: 36px;
+  --vpt-btn-font-size: 14px;
+  --vpt-btn-default-bg: var(--vpt-surface);
+  --vpt-btn-default-border: var(--vpt-border-strong);
+  --vpt-btn-default-text: var(--vpt-body-text);
+  --vpt-btn-default-hover-bg: var(--vpt-surface2);
+  --vpt-footer-bg: transparent;
+  --vpt-footer-color: #ffffff;
+  --vpt-footer-border: 0 solid #d9e0e2;
+  --vpt-footer-padding: 14px 0 20px;
+  --vpt-footer-link: #ffffff;
+  --vpt-module-bg: rgba(255,255,255,.9);
+  --vpt-module-border: 1px solid #cccccc;
+  --vpt-module-shadow: 10px 10px 60px -2px rgba(0,0,0,.85);
+  --vpt-module-radius: 3px;
+  --vpt-module-padding: 20px 25px 25px;
+  --vpt-page-header-size: 30px;
+  --vpt-page-header-weight: 300;
+  --vpt-page-header-border-left: 4px solid #ff6c2c;
+  --vpt-page-header-border-bottom: 0;
+  --vpt-page-header-padding: 0 0 0 .6em;
+  --vpt-page-header-margin: 0 0 20px;
+  --vpt-table-head-bg: transparent;
+  --vpt-table-head-color: #333333;
+  --vpt-table-head-size: 14px;
+  --vpt-table-head-weight: bold;
+  --vpt-table-head-transform: none;
+  --vpt-table-cell-padding: 10px 12px;
+  --vpt-table-bg: #ffffff;
+  --vpt-h2-size: 24px;
+  --vpt-h2-weight: 400;
+  --vpt-h2-border: 1px solid #dddddd;
+  --vpt-h2-padding: .5em;
+  --vpt-progress-h: 8px;
+  --vpt-progress-radius: 4px;
+  --vpt-progress-bg: #e9e9e9;
+  --vpt-progress-bar: #ff6c2c;
+  --vpt-success: #18794a;
+  --vpt-success-soft: #e8f6ee;
+  --vpt-success-text: #1e6b3f;
+  --vpt-warning: #8a5300;
+  --vpt-warning-soft: #fff5e3;
+  --vpt-warning-text: #8a5300;
+  --vpt-danger: #c0282a;
+  --vpt-danger-soft: #fdeceb;
+  --vpt-danger-text: #a12622;
+  --vpt-info: #0e6f8a;
+  --vpt-info-soft: #e6f5f9;
+  --vpt-info-text: #0f6a82;
+  --vpt-media-bg: transparent;
+  color-scheme: light;
+}
+html body.jp#cpanel_body {
+  background-size:cover !important; background-repeat:no-repeat !important; background-position:center center !important; background-attachment:fixed !important;
+}
